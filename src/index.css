@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sv-black: #000000;
+  --color-sv-white: #FFFFFF;
+  --color-sv-pink: #EC168C;
+  --color-sv-dark: #090909;
+  --color-sv-gray: #737373;
+  --color-sv-light: #F2F2F2;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  :root {
+    --sv-black: #000000;
+    --sv-white: #FFFFFF;
+    --sv-pink: #EC168C;
+    --sv-dark: #090909;
+    --sv-gray: #737373;
+    --sv-light: #F2F2F2;
+    --sv-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #000000;
+    color: #FFFFFF;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #000000;
+    color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #EC168C;
+    color: #FFFFFF;
+  }
+}
+
+/* Marquee animation */
+@keyframes sv-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.sv-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: sv-marquee 32s linear infinite;
+}
+
+.sv-marquee-wrapper:hover .sv-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Slow film reel rotation */
+@keyframes sv-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sv-reel-spin {
+  animation: sv-spin-slow 28s linear infinite;
+  will-change: transform;
+}
+
+/* Focus visibility for keyboard navigation */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #EC168C;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .sv-marquee-track,
+  .sv-reel-spin {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

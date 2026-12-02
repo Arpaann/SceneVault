@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090909"/>
+      <stop offset="55%" stop-color="#191118"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <radialGradient id="twilight" cx="68%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#EC168C" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#EC168C" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amber" cx="28%" cy="62%" r="40%">
+      <stop offset="0%" stop-color="#E58B3C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <rect width="1200" height="900" fill="url(#twilight)"/>
+  <rect width="1200" height="900" fill="url(#amber)"/>
+  <!-- Distant Kathmandu rooftop silhouettes -->
+  <path d="M0 640H140V580H260V615H390V535H520V600H680V555H810V620H980V570H1100V610H1200V900H0Z" fill="#0B0B0B"/>
+  <!-- Foreground rooftop parapet & camera tripod silhouette -->
+  <rect x="0" y="720" width="1200" height="180" fill="#040404"/>
+  <path d="M740 720L790 505L840 720M790 505V455M745 455H855V485H745Z" stroke="#181818" stroke-width="10" stroke-linecap="square"/>
+  <circle cx="855" cy="470" r="14" fill="#EC168C" fill-opacity="0.7"/>
+  <!-- Anamorphic horizon streak -->
+  <rect x="0" y="468" width="1200" height="3" fill="#EC168C" fill-opacity="0.45"/>
+  <!-- Viewfinder crop guides -->
+  <path d="M84 116V84H116M1084 84H1116V116M84 784V816H116M1084 816H1116V784" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="600" cy="450" r="95" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+</svg>

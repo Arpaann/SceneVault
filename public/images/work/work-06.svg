@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <radialGradient id="softbox" cx="35%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090909" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rimPink" cx="76%" cy="54%" r="42%">
+      <stop offset="0%" stop-color="#EC168C" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#090909"/>
+  <rect width="1200" height="900" fill="url(#softbox)"/>
+  <rect width="1200" height="900" fill="url(#rimPink)"/>
+  <!-- Studio seamless floor curve -->
+  <path d="M0 735Q600 695 1200 735V900H0Z" fill="#050505"/>
+  <!-- Overhead softbox geometry -->
+  <polygon points="220,120 460,155 420,310 175,265" fill="#181818" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="2"/>
+  <polygon points="232,135 445,166 410,295 190,256" fill="#FFFFFF" fill-opacity="0.88"/>
+  <!-- Light cone -->
+  <polygon points="190,256 410,295 830,820 350,820" fill="#FFFFFF" fill-opacity="0.06"/>
+  <!-- Minimalist silhouette subject on apple box -->
+  <rect x="550" y="650" width="120" height="80" fill="#111111" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <circle cx="610" cy="405" r="46" fill="#121212" stroke="#EC168C" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M535 650C538 525 562 475 610 475C658 475 682 525 685 650Z" fill="#121212" stroke="#EC168C" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- C-Stand silhouette -->
+  <line x1="910" y1="210" x2="910" y2="755" stroke="#222222" stroke-width="6"/>
+  <path d="M850 795L910 740L970 795" stroke="#222222" stroke-width="5"/>
+</svg>

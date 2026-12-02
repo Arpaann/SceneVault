@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bhSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06080D"/>
+      <stop offset="50%" stop-color="#141C2B"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="bhGlow" cx="50%" cy="44%" r="55%">
+      <stop offset="0%" stop-color="#EC168C" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#4A6FA5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bhSky)"/>
+  <rect width="1200" height="900" fill="url(#bhGlow)"/>
+  <!-- Layered Himalayan ridges -->
+  <path d="M0 500L160 390L310 460L510 315L690 430L880 340L1060 445L1200 380V900H0Z" fill="#0E131D"/>
+  <path d="M0 575L210 495L430 580L640 465L870 555L1070 485L1200 545V900H0Z" fill="#090C12"/>
+  <rect x="0" y="510" width="1200" height="170" fill="url(#mist)"/>
+  <!-- Winding valley road -->
+  <path d="M0 715C240 650 420 790 650 695C860 608 1030 685 1200 640V900H0Z" fill="#050506"/>
+  <path d="M510 900C555 815 620 770 675 725C710 696 745 670 790 642" stroke="#EC168C" stroke-opacity="0.55" stroke-width="2.5" stroke-dasharray="10 10"/>
+  <!-- 2.39:1 letterbox framing lines -->
+  <line x1="0" y1="145" x2="1200" y2="145" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="0" y1="755" x2="1200" y2="755" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+</svg>
