@@ -46,10 +46,13 @@ export const SITE_CONFIG = {
     { display: '+977 9767864603', href: 'tel:+9779767864603', label: 'CALL BIR BHADRA' },
   ],
   /**
-   * Editable social links. Add real URLs when accounts are ready:
-   * e.g. { label: 'INSTAGRAM', href: 'https://instagram.com/...' }
+   * Editable social links rendered in the footer.
    */
-  socialLinks: [] as SocialLink[],
+  socialLinks: [
+    { label: 'INSTAGRAM', href: 'https://www.instagram.com/scene_vault11/' },
+    { label: 'TIKTOK', href: 'https://www.tiktok.com/@scene_vault110' },
+    { label: 'WHATSAPP', href: 'https://wa.me/9779768903634' },
+  ] as SocialLink[],
 };
 
 export const NAV_ITEMS = [
@@ -169,7 +172,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   },
   {
     index: '02',
-    name: 'JISHAN BUDDHA MAGAR',
+    name: 'JISHAN BUDHA MAGAR',
     shortName: 'JISHAN',
     role: 'CEO & Cinematographer',
     description:
@@ -180,7 +183,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
   },
   {
     index: '03',
-    name: 'BIR BHADRA MAN SINGH BASNT',
+    name: 'BIR BHADRA MAN SINGH BASNET',
     shortName: 'BIR BHADRA',
     role: 'Director & Writer',
     description:

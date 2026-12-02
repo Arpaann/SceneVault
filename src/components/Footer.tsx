@@ -70,10 +70,10 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Editable Social Links (renders actual links when added in src/data/site.ts) */}
+          {/* Social Links (Instagram, TikTok, WhatsApp) */}
           <div className="space-y-4 lg:col-span-2">
             <p className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#737373]">
-              CHANNELS
+              SOCIALS
             </p>
             {SITE_CONFIG.socialLinks.length > 0 ? (
               <ul className="space-y-2.5 font-mono text-xs tracking-[0.14em] uppercase">
