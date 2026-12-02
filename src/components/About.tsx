@@ -45,7 +45,7 @@ export function About() {
 
             {/* Small visual element featuring the SCENE VAULT logo */}
             <div className="inline-flex w-fit items-center gap-5 border border-black/15 bg-[#F2F2F2] p-5">
-              <SceneVaultLogo variant="light" showWordmark={false} />
+              <SceneVaultLogo variant="light" showWordmark={false} size={56} />
               <div className="border-l border-black/15 pl-5 font-mono text-[11px] leading-relaxed tracking-[0.16em] uppercase text-[#737373]">
                 <p className="font-semibold text-black">SCENE VAULT STUDIO</p>
                 <p>EST. KATHMANDU — 2026</p>

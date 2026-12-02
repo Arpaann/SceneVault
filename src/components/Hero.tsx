@@ -20,11 +20,16 @@ export function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden"
       >
-        <div className="absolute top-1/2 right-[-12%] -translate-y-1/2 opacity-[0.16] md:right-[-4%] md:opacity-[0.22]">
+        <div className="absolute top-1/2 right-[-12%] -translate-y-1/2 opacity-[0.2] md:right-[-4%] md:opacity-[0.28]">
           <div className="sv-reel-spin relative flex h-[340px] w-[340px] items-center justify-center rounded-full border border-white/25 md:h-[540px] md:w-[540px]">
             <div className="h-[74%] w-[74%] rounded-full border border-dashed border-white/25" />
-            <div className="absolute h-[42%] w-[42%] rounded-full border border-[#EC168C]/60" />
-            <div className="absolute h-4 w-4 rounded-full bg-[#EC168C]" />
+            <div className="absolute flex h-[42%] w-[42%] items-center justify-center rounded-full border border-[#EC168C]/60">
+              <img
+                src="/images/scene-vault-logo.png"
+                alt=""
+                className="h-24 w-24 rounded-full object-contain opacity-65 md:h-36 md:w-36"
+              />
+            </div>
             {/* Sprocket dots */}
             {[0, 60, 120, 180, 240, 300].map((deg) => (
               <span

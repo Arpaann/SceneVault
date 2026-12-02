@@ -21,6 +21,7 @@ export interface TeamMember {
   phoneHref: string;
   email?: string;
   emailHref?: string;
+  linkedin?: string;
   image: string;
 }
 
@@ -163,7 +164,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
     emailHref: 'mailto:arpanbhattarai911@gmail.com',
     phone: '+977 9768903634',
     phoneHref: 'tel:+9779768903634',
-    image: '/images/team/member-01.jpg',
+    linkedin: 'https://www.linkedin.com/in/arpan-bhattarai-8b63ba370/',
+    image: '/images/team/arpan-bhattarai.jpg',
   },
   {
     index: '02',
