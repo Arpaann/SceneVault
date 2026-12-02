@@ -50,7 +50,8 @@ export function Team() {
                     alt={`${member.name} — ${member.role}`}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-cover object-top grayscale transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03] group-hover:grayscale-0"
+                    style={{ objectPosition: member.imagePosition ?? 'center' }}
+                    className="h-full w-full object-cover grayscale transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03] group-hover:grayscale-0"
                   />
                   <div className="pointer-events-none absolute top-4 left-4 bg-black/85 px-3 py-1 font-mono text-[10px] tracking-[0.18em] uppercase text-white">
                     MEMBER {member.index}

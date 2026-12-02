@@ -23,6 +23,7 @@ export interface TeamMember {
   emailHref?: string;
   linkedin?: string;
   image: string;
+  imagePosition?: string;
 }
 
 export interface SocialLink {
@@ -169,6 +170,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     phoneHref: 'tel:+9779768903634',
     linkedin: 'https://www.linkedin.com/in/arpan-bhattarai-8b63ba370/',
     image: '/images/team/arpan-bhattarai.jpg',
+    imagePosition: '50% 60%',
   },
   {
     index: '02',
@@ -179,7 +181,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'Responsible for company leadership, cinematography, production management, and visual execution.',
     phone: '+977 9700751215',
     phoneHref: 'tel:+9779700751215',
-    image: '/images/team/member-02.jpg',
+    image: '/images/team/jishan-budha-magar.jpg',
+    imagePosition: '68% 28%',
   },
   {
     index: '03',
@@ -190,7 +193,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'Responsible for directing, storytelling, screenplay development, and creative narrative.',
     phone: '+977 9767864603',
     phoneHref: 'tel:+9779767864603',
-    image: '/images/team/member-03.jpg',
+    image: '/images/team/bir-bhadra-basnet.jpg',
+    imagePosition: '42% 38%',
   },
 ];
 
