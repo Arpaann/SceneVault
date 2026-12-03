@@ -21,7 +21,7 @@ export interface TeamMember {
   phoneHref: string;
   email?: string;
   emailHref?: string;
-  linkedin?: string;
+  linktree?: string;
   image: string;
   imagePosition?: string;
 }
@@ -52,6 +52,7 @@ export const SITE_CONFIG = {
   socialLinks: [
     { label: 'INSTAGRAM', href: 'https://www.instagram.com/scene_vault11/' },
     { label: 'TIKTOK', href: 'https://www.tiktok.com/@scene_vault110' },
+    { label: 'LINKEDIN', href: 'https://www.linkedin.com/company/scene-vault/' },
     { label: 'WHATSAPP', href: 'https://wa.me/9779768903634' },
   ] as SocialLink[],
 };
@@ -168,7 +169,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     emailHref: 'mailto:arpanbhattarai911@gmail.com',
     phone: '+977 9768903634',
     phoneHref: 'tel:+9779768903634',
-    linkedin: 'https://www.linkedin.com/in/arpan-bhattarai-8b63ba370/',
+    linktree: 'https://linktr.ee/NapraB',
     image: '/images/team/arpan-bhattarai.jpg',
     imagePosition: '50% 60%',
   },

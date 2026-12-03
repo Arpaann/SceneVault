@@ -1,5 +1,23 @@
 import { MARQUEE_SEGMENTS } from '../data/site';
 
+function AsteriskMark() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className="h-5 w-5 shrink-0 text-[#EC168C] sm:h-6 sm:w-6 md:h-7 md:w-7"
+    >
+      <path
+        d="M12 2V22M2 12H22M4.93 4.93L19.07 19.07M19.07 4.93L4.93 19.07"
+        stroke="currentColor"
+        strokeWidth="2.6"
+        strokeLinecap="square"
+      />
+    </svg>
+  );
+}
+
 export function Marquee() {
   return (
     <div
@@ -22,7 +40,7 @@ export function Marquee() {
                 >
                   {word}
                 </span>
-                <span className="text-xl text-[#EC168C] sm:text-2xl md:text-3xl">✳</span>
+                <AsteriskMark />
               </span>
             ))}
           </div>

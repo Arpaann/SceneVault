@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowUpRight, Linkedin, Mail, Phone } from 'lucide-react';
+import { ArrowUpRight, Link2, Mail, Phone } from 'lucide-react';
 import { TEAM_MEMBERS } from '../data/site';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -92,16 +92,16 @@ export function Team() {
                   <span>{member.phone}</span>
                 </a>
 
-                {member.linkedin && (
+                {member.linktree && (
                   <a
-                    href={member.linkedin}
+                    href={member.linktree}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group/link flex items-center justify-between text-black transition-colors duration-200 hover:text-[#EC168C]"
                   >
                     <span className="flex items-center gap-3">
-                      <Linkedin className="h-4 w-4 shrink-0 text-[#EC168C]" />
-                      <span>LINKEDIN PROFILE</span>
+                      <Link2 className="h-4 w-4 shrink-0 text-[#EC168C]" />
+                      <span>LINKTREE</span>
                     </span>
                     <ArrowUpRight className="h-3.5 w-3.5 text-[#EC168C] transition-transform duration-200 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
                   </a>
